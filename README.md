@@ -2,6 +2,10 @@
 
 # CF-Server-Monitor
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 基于 Cloudflare Workers、D1 和 Durable Objects 的轻量级多服务器监控面板。
 
 <p>
